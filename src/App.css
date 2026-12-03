@@ -248,3 +248,31 @@ footer {
   margin-top: auto;
   padding-top: 16px;
 }
+
+/* Mobile navbar fix */
+@media (max-width: 420px) {
+  .navbar {
+    background-color: #0b0b12;
+    gap: 8px;
+    padding: 12px 10px;
+    flex-wrap: nowrap;
+    z-index: 1000;
+  }
+
+  .logo {
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 9px;
+    white-space: nowrap;
+  }
+
+  .nav-links a {
+    font-size: 10px;
+  }
+}
+
